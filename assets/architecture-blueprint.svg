@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" fill="none">
+  <rect width="1200" height="210" rx="14" fill="#0B1120"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="208.5" rx="13.25" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="24" y="34" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#A855F7" letter-spacing="0.8">SYSTEM ARCHITECTURE BLUEPRINT · VERIFIED PRODUCTION STACK</text>
+  <text x="1176" y="34" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">END-TO-END INFRASTRUCTURE PATTERN</text>
+  
+    <rect x="20" y="54" width="214" height="132" rx="10" fill="#0F172A" stroke="#06B6D4" stroke-opacity="0.45"/>
+    <rect x="20" y="54" width="214" height="24" rx="8" fill="#06B6D4" fill-opacity="0.16"/>
+    <text x="32" y="70" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#06B6D4">01 · CLIENTS &amp; INGRESS</text>
+    <text x="34" y="94" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ Next.js 14 / React 18</text><text x="34" y="116" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ Capacitor Android APK</text><text x="34" y="138" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ Chrome MV3 Extensions</text><text x="34" y="160" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ Telegram &amp; Discord</text>
+    <path d="M 236 112 H 250 M 245 107 L 251 112 L 245 117" stroke="#475569" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="254" y="54" width="214" height="132" rx="10" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.45"/>
+    <rect x="254" y="54" width="214" height="24" rx="8" fill="#F59E0B" fill-opacity="0.16"/>
+    <text x="266" y="70" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#F59E0B">02 · AUTH &amp; SECURITY</text>
+    <text x="268" y="94" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ JWT + HTTP-Only Cookies</text><text x="268" y="116" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ Google OAuth 2.0 / Scrypt</text><text x="268" y="138" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ 11-Role RBAC + Rate Limit</text><text x="268" y="160" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ AES-256-GCM / PBKDF2</text>
+    <path d="M 470 112 H 484 M 479 107 L 485 112 L 479 117" stroke="#475569" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="488" y="54" width="214" height="132" rx="10" fill="#0F172A" stroke="#6366F1" stroke-opacity="0.45"/>
+    <rect x="488" y="54" width="214" height="24" rx="8" fill="#6366F1" fill-opacity="0.16"/>
+    <text x="500" y="70" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#6366F1">03 · CORE API &amp; AI</text>
+    <text x="502" y="94" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ FastAPI / Express / DRF</text><text x="502" y="116" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ GraphQL (Graphene/Apollo)</text><text x="502" y="138" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ Socket.IO / WS Real-Time</text><text x="502" y="160" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ Gemini &amp; OpenAI Routers</text>
+    <path d="M 704 112 H 718 M 713 107 L 719 112 L 713 117" stroke="#475569" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="722" y="54" width="214" height="132" rx="10" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.45"/>
+    <rect x="722" y="54" width="214" height="24" rx="8" fill="#A855F7" fill-opacity="0.16"/>
+    <text x="734" y="70" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#A855F7">04 · WORKERS &amp; QUEUES</text>
+    <text x="736" y="94" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ BullMQ + Redis (ioredis)</text><text x="736" y="116" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ APScheduler Cron Pipelines</text><text x="736" y="138" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ State Machine Executors</text><text x="736" y="160" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ Anti-Fraud &amp; Liveness</text>
+    <path d="M 938 112 H 952 M 947 107 L 953 112 L 947 117" stroke="#475569" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="956" y="54" width="214" height="132" rx="10" fill="#0F172A" stroke="#10B981" stroke-opacity="0.45"/>
+    <rect x="956" y="54" width="214" height="24" rx="8" fill="#10B981" fill-opacity="0.16"/>
+    <text x="968" y="70" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#10B981">05 · DATA &amp; OPS</text>
+    <text x="970" y="94" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ PostgreSQL + Prisma ORM</text><text x="970" y="116" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ MongoDB + SQLAlchemy</text><text x="970" y="138" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ Redis Cache + Prometheus</text><text x="970" y="160" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">▸ Docker + GitHub Actions CI</text>
+    
+</svg>

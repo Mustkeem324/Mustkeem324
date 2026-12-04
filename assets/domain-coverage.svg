@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" fill="none">
+  <rect width="1200" height="330" rx="14" fill="#0B1120"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="328.5" rx="13.25" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="24" y="34" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#10B981" letter-spacing="0.8">14/14 AUDITED TECHNICAL CATEGORIES · EVIDENCE-BACKED REPO COUNTS</text>
+  <text x="1176" y="34" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">MULTI-TAGGED ACROSS 131 PUBLIC REPOS</text>
+  <line x1="20" y1="46" x2="1180" y2="46" stroke="#1E293B"/>
+  
+    <rect x="20" y="58" width="574" height="30" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="20" y="58" width="4" height="30" rx="2" fill="#F59E0B"/>
+    <text x="34" y="77" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">JS / TS &amp; Web Dev</text>
+    <text x="236" y="77" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">Next.js, React, Chrome MV3</text>
+    <rect x="454" y="68" width="90" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="454" y="68" width="90.0" height="9" rx="4.5" fill="#F59E0B"/>
+    <text x="580" y="77" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#F59E0B">58</text>
+    <rect x="606" y="58" width="574" height="30" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="606" y="58" width="4" height="30" rx="2" fill="#06B6D4"/>
+    <text x="620" y="77" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Backend Engineering</text>
+    <text x="822" y="77" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">Express, FastAPI, Django</text>
+    <rect x="1040" y="68" width="90" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="1040" y="68" width="65.2" height="9" rx="4.5" fill="#06B6D4"/>
+    <text x="1166" y="77" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#06B6D4">42</text>
+    <rect x="20" y="94" width="574" height="30" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="20" y="94" width="4" height="30" rx="2" fill="#3B82F6"/>
+    <text x="34" y="113" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Python Development</text>
+    <text x="236" y="113" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">FastAPI, Django, Pytest</text>
+    <rect x="454" y="104" width="90" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="454" y="104" width="63.6" height="9" rx="4.5" fill="#3B82F6"/>
+    <text x="580" y="113" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#3B82F6">41</text>
+    <rect x="606" y="94" width="574" height="30" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="606" y="94" width="4" height="30" rx="2" fill="#6366F1"/>
+    <text x="620" y="113" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">REST &amp; GraphQL APIs</text>
+    <text x="822" y="113" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">DRF, Graphene, Express</text>
+    <rect x="1040" y="104" width="90" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="1040" y="104" width="54.3" height="9" rx="4.5" fill="#6366F1"/>
+    <text x="1166" y="113" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#6366F1">35</text>
+    <rect x="20" y="130" width="574" height="30" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="20" y="130" width="4" height="30" rx="2" fill="#10B981"/>
+    <text x="34" y="149" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Database Integration</text>
+    <text x="236" y="149" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">Postgres, Mongo, Redis</text>
+    <rect x="454" y="140" width="90" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="454" y="140" width="48.1" height="9" rx="4.5" fill="#10B981"/>
+    <text x="580" y="149" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#10B981">31</text>
+    <rect x="606" y="130" width="574" height="30" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="606" y="130" width="4" height="30" rx="2" fill="#EC4899"/>
+    <text x="620" y="149" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Web Scraping &amp; Extraction</text>
+    <text x="822" y="149" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">BS4, cURL, API Parsers</text>
+    <rect x="1040" y="140" width="90" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="1040" y="140" width="46.6" height="9" rx="4.5" fill="#EC4899"/>
+    <text x="1166" y="149" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#EC4899">30</text>
+    <rect x="20" y="166" width="574" height="30" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="20" y="166" width="4" height="30" rx="2" fill="#22D3EE"/>
+    <text x="34" y="185" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Workflow Automation</text>
+    <text x="236" y="185" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">BullMQ, APScheduler, CI</text>
+    <rect x="454" y="176" width="90" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="454" y="176" width="38.8" height="9" rx="4.5" fill="#22D3EE"/>
+    <text x="580" y="185" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#22D3EE">25</text>
+    <rect x="606" y="166" width="574" height="30" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="606" y="166" width="4" height="30" rx="2" fill="#EF4444"/>
+    <text x="620" y="185" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Auth &amp; Security</text>
+    <text x="822" y="185" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">JWT, OAuth2, AES-GCM</text>
+    <rect x="1040" y="176" width="90" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="1040" y="176" width="38.8" height="9" rx="4.5" fill="#EF4444"/>
+    <text x="1166" y="185" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#EF4444">25</text>
+    <rect x="20" y="202" width="574" height="30" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="20" y="202" width="4" height="30" rx="2" fill="#8B5CF6"/>
+    <text x="34" y="221" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Full-Stack Systems</text>
+    <text x="236" y="221" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">HRMS, ATS, Chat, Portals</text>
+    <rect x="454" y="212" width="90" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="454" y="212" width="35.7" height="9" rx="4.5" fill="#8B5CF6"/>
+    <text x="580" y="221" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#8B5CF6">23</text>
+    <rect x="606" y="202" width="574" height="30" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="606" y="202" width="4" height="30" rx="2" fill="#14B8A6"/>
+    <text x="620" y="221" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Dev Tools &amp; Utilities</text>
+    <text x="822" y="221" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">Extensions, Electron, CLI</text>
+    <rect x="1040" y="212" width="90" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="1040" y="212" width="34.1" height="9" rx="4.5" fill="#14B8A6"/>
+    <text x="1166" y="221" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#14B8A6">22</text>
+    <rect x="20" y="238" width="574" height="30" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="20" y="238" width="4" height="30" rx="2" fill="#777BB4"/>
+    <text x="34" y="257" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">PHP Development</text>
+    <text x="236" y="257" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">Webhooks, cURL, Scrapers</text>
+    <rect x="454" y="248" width="90" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="454" y="248" width="32.6" height="9" rx="4.5" fill="#777BB4"/>
+    <text x="580" y="257" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#777BB4">21</text>
+    <rect x="606" y="238" width="574" height="30" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="606" y="238" width="4" height="30" rx="2" fill="#38BDF8"/>
+    <text x="620" y="257" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Telegram &amp; Discord Bots</text>
+    <text x="822" y="257" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">Telegraf, PTB, discord.py</text>
+    <rect x="1040" y="248" width="90" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="1040" y="248" width="29.5" height="9" rx="4.5" fill="#38BDF8"/>
+    <text x="1166" y="257" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#38BDF8">19</text>
+    <rect x="20" y="274" width="574" height="30" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="20" y="274" width="4" height="30" rx="2" fill="#A855F7"/>
+    <text x="34" y="293" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">AI &amp; Intelligent Apps</text>
+    <text x="236" y="293" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">Gemini, OpenAI, Biometrics</text>
+    <rect x="454" y="284" width="90" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="454" y="284" width="17.1" height="9" rx="4.5" fill="#A855F7"/>
+    <text x="580" y="293" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#A855F7">11</text>
+    <rect x="606" y="274" width="574" height="30" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="606" y="274" width="4" height="30" rx="2" fill="#34D399"/>
+    <text x="620" y="293" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC">Data Analytics &amp; EDA</text>
+    <text x="822" y="293" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">Crop Stats, EDA, Charts</text>
+    <rect x="1040" y="284" width="90" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="1040" y="284" width="10.9" height="9" rx="4.5" fill="#34D399"/>
+    <text x="1166" y="293" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#34D399">7</text>
+</svg>

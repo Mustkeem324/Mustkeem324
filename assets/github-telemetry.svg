@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" fill="none">
+  <rect width="1200" height="310" rx="14" fill="#0B1120"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="308.5" rx="13.25" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Panel 1 -->
+  <rect x="18" y="18" width="376" height="274" rx="10" fill="#0F172A" stroke="#1E293B"/>
+  <text x="36" y="44" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#38BDF8" letter-spacing="0.8">01 · REPOSITORY VELOCITY (2022–2026)</text>
+  <text x="36" y="66" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">131 Public Original · 27 Private · 1 Org (159 Total)</text>
+  <text x="36" y="84" font-family="ui-monospace, monospace" font-size="11" fill="#64748B">2026 Active Pushes: 12 Flagship Repos · 777 Commits</text>
+  <line x1="36" y1="250" x2="372" y2="250" stroke="#334155" stroke-width="1"/>
+  
+    <rect x="44" y="244" width="38" height="6" rx="4" fill="#475569" fill-opacity="0.88"/>
+    <text x="63" y="238" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F8FAFC">1</text>
+    <text x="63" y="268" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">2022</text>
+    <rect x="108" y="234" width="38" height="16" rx="4" fill="#38BDF8" fill-opacity="0.88"/>
+    <text x="127" y="228" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F8FAFC">18</text>
+    <text x="127" y="268" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">2023</text>
+    <rect x="172" y="168" width="38" height="82" rx="4" fill="#6366F1" fill-opacity="0.88"/>
+    <text x="191" y="162" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F8FAFC">90</text>
+    <text x="191" y="268" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">2024</text>
+    <rect x="236" y="240" width="38" height="10" rx="4" fill="#10B981" fill-opacity="0.88"/>
+    <text x="255" y="234" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F8FAFC">11</text>
+    <text x="255" y="268" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">2025</text>
+    <rect x="300" y="242" width="38" height="8" rx="4" fill="#22D3EE" fill-opacity="0.88"/>
+    <text x="319" y="236" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#F8FAFC">9</text>
+    <text x="319" y="268" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">2026</text>
+  <text x="36" y="284" font-family="ui-monospace, monospace" font-size="10" fill="#64748B">Peak volume in 2024 (90) → High-depth SaaS in 2026</text>
+
+  <!-- Panel 2 -->
+  <rect x="408" y="18" width="384" height="274" rx="10" fill="#0F172A" stroke="#1E293B"/>
+  <text x="426" y="44" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#818CF8" letter-spacing="0.8">02 · VERIFIED SOURCE BYTES (8.92 MB)</text>
+  <clipPath id="stackClip"><rect x="426" y="68" width="348" height="14" rx="7"/></clipPath>
+  <g clip-path="url(#stackClip)">
+    <rect x="426" y="68" width="193.6" height="14" fill="#3178C6"/><rect x="619.6" y="68" width="84.2" height="14" fill="#3572A5"/><rect x="703.8000000000001" y="68" width="35.1" height="14" fill="#F1E05A"/><rect x="738.9000000000001" y="68" width="14.0" height="14" fill="#E34C26"/><rect x="752.9000000000001" y="68" width="9.7" height="14" fill="#777BB4"/><rect x="762.6000000000001" y="68" width="11.4" height="14" fill="#A855F7"/>
+  </g>
+  
+    <circle cx="432" cy="104" r="4.5" fill="#3178C6"/>
+    <text x="444" y="108" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#E2E8F0">TypeScript</text>
+    <rect x="546" y="99" width="90" height="8" rx="4" fill="#1E293B"/>
+    <rect x="546" y="99" width="83.4" height="8" rx="4" fill="#3178C6"/>
+    <text x="776" y="108" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#CBD5E1">55.62% <tspan fill="#64748B">(4.97 MB)</tspan></text>
+    <circle cx="432" cy="134" r="4.5" fill="#3572A5"/>
+    <text x="444" y="138" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#E2E8F0">Python</text>
+    <rect x="546" y="129" width="90" height="8" rx="4" fill="#1E293B"/>
+    <rect x="546" y="129" width="36.3" height="8" rx="4" fill="#3572A5"/>
+    <text x="776" y="138" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#CBD5E1">24.20% <tspan fill="#64748B">(2.16 MB)</tspan></text>
+    <circle cx="432" cy="164" r="4.5" fill="#F1E05A"/>
+    <text x="444" y="168" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#E2E8F0">JavaScript</text>
+    <rect x="546" y="159" width="90" height="8" rx="4" fill="#1E293B"/>
+    <rect x="546" y="159" width="15.2" height="8" rx="4" fill="#F1E05A"/>
+    <text x="776" y="168" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#CBD5E1">10.10% <tspan fill="#64748B">(902 KB)</tspan></text>
+    <circle cx="432" cy="194" r="4.5" fill="#E34C26"/>
+    <text x="444" y="198" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#E2E8F0">HTML</text>
+    <rect x="546" y="189" width="90" height="8" rx="4" fill="#1E293B"/>
+    <rect x="546" y="189" width="7" height="8" rx="4" fill="#E34C26"/>
+    <text x="776" y="198" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#CBD5E1">4.01% <tspan fill="#64748B">(358 KB)</tspan></text>
+    <circle cx="432" cy="224" r="4.5" fill="#777BB4"/>
+    <text x="444" y="228" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#E2E8F0">PHP</text>
+    <rect x="546" y="219" width="90" height="8" rx="4" fill="#1E293B"/>
+    <rect x="546" y="219" width="7" height="8" rx="4" fill="#777BB4"/>
+    <text x="776" y="228" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#CBD5E1">2.79% <tspan fill="#64748B">(249 KB)</tspan></text>
+    <circle cx="432" cy="254" r="4.5" fill="#A855F7"/>
+    <text x="444" y="258" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#E2E8F0">CSS / NB / EJS</text>
+    <rect x="546" y="249" width="90" height="8" rx="4" fill="#1E293B"/>
+    <rect x="546" y="249" width="7" height="8" rx="4" fill="#A855F7"/>
+    <text x="776" y="258" text-anchor="end" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#CBD5E1">3.28% <tspan fill="#64748B">(293 KB)</tspan></text>
+  <text x="426" y="284" font-family="ui-monospace, monospace" font-size="10" fill="#64748B">Measured across all 131 public repositories via GraphQL</text>
+
+  <!-- Panel 3 -->
+  <rect x="806" y="18" width="376" height="274" rx="10" fill="#0F172A" stroke="#1E293B"/>
+  <text x="826" y="44" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#10B981" letter-spacing="0.8">03 · DOMAIN ENGINEERING SCORES (/10)</text>
+  <line x1="826" y1="58" x2="1164" y2="58" stroke="#1E293B"/>
+  
+    <text x="826" y="88" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">Backend &amp; APIs</text>
+    <rect x="980" y="78" width="136" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="980" y="78" width="123.8" height="9" rx="4.5" fill="#06B6D4"/>
+    <text x="1166" y="88" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#06B6D4">9.1</text>
+    <text x="826" y="120" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">Full-Stack &amp; SaaS</text>
+    <rect x="980" y="110" width="136" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="980" y="110" width="122.4" height="9" rx="4.5" fill="#6366F1"/>
+    <text x="1166" y="120" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#6366F1">9.0</text>
+    <text x="826" y="152" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">Bots &amp; Automation</text>
+    <rect x="980" y="142" width="136" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="980" y="142" width="121.0" height="9" rx="4.5" fill="#10B981"/>
+    <text x="1166" y="152" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#10B981">8.9</text>
+    <text x="826" y="184" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">AI &amp; Intelligence</text>
+    <rect x="980" y="174" width="136" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="980" y="174" width="118.3" height="9" rx="4.5" fill="#A855F7"/>
+    <text x="1166" y="184" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#A855F7">8.7</text>
+    <text x="826" y="216" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">Auth &amp; Security</text>
+    <rect x="980" y="206" width="136" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="980" y="206" width="117.0" height="9" rx="4.5" fill="#F59E0B"/>
+    <text x="1166" y="216" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#F59E0B">8.6</text>
+    <text x="826" y="248" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">Scraping &amp; Analytics</text>
+    <rect x="980" y="238" width="136" height="9" rx="4.5" fill="#1E293B"/>
+    <rect x="980" y="238" width="111.5" height="9" rx="4.5" fill="#EC4899"/>
+    <text x="1166" y="248" text-anchor="end" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#EC4899">8.2</text>
+  <rect x="826" y="256" width="338" height="26" rx="6" fill="#064E3B" fill-opacity="0.45" stroke="#10B981" stroke-opacity="0.4"/>
+  <text x="840" y="273" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#A7F3D0">OVERALL ACCOUNT RATING: A+ (8.8 / 10.0)</text>
+</svg>
