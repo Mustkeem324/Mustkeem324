@@ -4,23 +4,23 @@
   <img src="./assets/hero-console.svg" width="100%" alt="Mustkeem Ahmad — Systems Architect Command Console" />
 </a>
 
+<br/><br/>
+
+<a href="https://github.com/Mustkeem324"><img src="https://komarev.com/ghpvc/?username=mustkeem324&label=VIEWS&color=06B6D4&style=for-the-badge" alt="Profile Views" /></a>
+<a href="https://github.com/Mustkeem324?tab=followers"><img src="https://img.shields.io/badge/FOLLOWERS-16-6366F1?style=for-the-badge&logo=github&logoColor=white" alt="Followers" /></a>
+<a href="https://github.com/Mustkeem324?tab=repositories"><img src="https://img.shields.io/github/stars/Mustkeem324?label=STARS&color=10B981&style=for-the-badge" alt="Stars" /></a>
+<a href="https://github.com/Mustkeem324?tab=repositories"><img src="https://img.shields.io/badge/PUBLIC_REPOS-131_ORIGINAL-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Public Repos" /></a>
+<a href="#05--all-evaluation-scores--master-scorecard"><img src="https://img.shields.io/badge/AUDIT_SCORE-8.8%2F10_(A%2B)-10B981?style=for-the-badge" alt="Audit Score" /></a>
+<a href="mailto:mustkeem@freelancekar.com"><img src="https://img.shields.io/badge/STATUS-OPEN_(LIMITED_SLOTS)-22C55E?style=for-the-badge" alt="Availability" /></a>
+
 <br/>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=mustkeem324&label=VIEWS&color=06B6D4&style=for-the-badge)](https://github.com/Mustkeem324)
-[![Followers](https://img.shields.io/github/followers/Mustkeem324?label=FOLLOWERS&color=6366F1&style=for-the-badge)](https://github.com/Mustkeem324?tab=followers)
-[![Stars](https://img.shields.io/github/stars/Mustkeem324?label=STARS&color=10B981&style=for-the-badge)](https://github.com/Mustkeem324?tab=repositories)
-[![Public Repos](https://img.shields.io/badge/PUBLIC_REPOS-131_ORIGINAL-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mustkeem324?tab=repositories)
-[![Portfolio Grade](https://img.shields.io/badge/AUDIT_SCORE-8.8%2F10_(A%2B)-10B981?style=for-the-badge)](https://github.com/Mustkeem324/Mustkeem324#-all-evaluation-scores--master-scorecard)
-[![Availability](https://img.shields.io/badge/STATUS-OPEN_(LIMITED_SLOTS)-22C55E?style=for-the-badge)](mailto:mustkeem@freelancekar.com)
-
-<br/>
-
-[![Freelancekar](https://img.shields.io/badge/STUDIO-FREELANCEKAR.COM-0F172A?style=flat-square&logo=vercel&logoColor=06B6D4)](https://freelancekar.com/)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-LIVE_SITE-0F172A?style=flat-square&logo=react&logoColor=38BDF8)](https://portfolio-five-mu-18.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-MUSTKEEM_AHMAD-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mustkeemahmad324)
-[![X](https://img.shields.io/badge/X-@MUSTKEEM324-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Mustkeem324)
-[![Telegram](https://img.shields.io/badge/TELEGRAM-@CHEGGNX-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/cheggnx)
-[![Email](https://img.shields.io/badge/EMAIL-MUSTKEEM%40FREELANCEKAR.COM-DC2626?style=flat-square&logo=gmail&logoColor=white)](mailto:mustkeem@freelancekar.com)
+<a href="https://freelancekar.com/"><img src="https://img.shields.io/badge/STUDIO-FREELANCEKAR.COM-0F172A?style=flat-square&logo=vercel&logoColor=06B6D4" alt="Freelancekar" /></a>
+<a href="https://portfolio-five-mu-18.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE_SITE-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/mustkeemahmad324"><img src="https://img.shields.io/badge/LINKEDIN-MUSTKEEM_AHMAD-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/Mustkeem324"><img src="https://img.shields.io/badge/X-@MUSTKEEM324-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://t.me/cheggnx"><img src="https://img.shields.io/badge/TELEGRAM-@CHEGGNX-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="mailto:mustkeem@freelancekar.com"><img src="https://img.shields.io/badge/EMAIL-MUSTKEEM%40FREELANCEKAR.COM-DC2626?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -44,8 +44,7 @@
   <img src="./assets/github-telemetry.svg" width="100%" alt="GitHub Telemetry and Language Byte Footprint" />
 </div>
 
-<details>
-<summary><b>📊 Full Account Audit Breakdown (Language Bytes, Repo Distribution & Collaboration Metrics)</b></summary>
+### Account Audit Breakdown (Language Bytes, Repo Distribution & Activity)
 
 | Language | Source Bytes | Share | Public Repos (Primary) | Dominant Frameworks / Usage |
 | :--- | ---: | ---: | ---: | :--- |
@@ -63,8 +62,6 @@
 - **Engagement & Maintenance Signals:** `77` stars, `41` forks, `4` public issues, `6` pull requests, `0` formal GitHub releases; activity feed privacy is enabled on GitHub profile, so all metrics above are computed directly from GraphQL repository trees and default-branch commit histories (`777` public commits).
 - **Yearly Creation Cadence:** `2018` (1) · `2019` (1) · `2022` (1) · `2023` (18) · `2024` (90) · `2025` (11) · `2026` (9 created, **12** actively pushed).
 
-</details>
-
 ---
 
 ## 03 · 14/14 Technical Capability Matrix
@@ -73,8 +70,7 @@
   <img src="./assets/domain-coverage.svg" width="100%" alt="14 Technical Categories Coverage Matrix" />
 </div>
 
-<details>
-<summary><b>🧭 Complete 14-Category Evidence Map (All Categories Verified Against Repository Source)</b></summary>
+### Complete 14-Category Evidence Map (Verified Against Repository Source)
 
 | # | Technical Category | Repos | Verified Frameworks, Libraries & Protocols | Primary Anchor Repositories |
 | :-: | :--- | :-: | :--- | :--- |
@@ -92,8 +88,6 @@
 | **12** | **Telegram & Discord Bots** | **19** | Telegraf, `node-telegram-bot-api`, `python-telegram-bot`, Grammy, `discord.py`, `boto3` | [`telegram-referral-saas`](https://github.com/Mustkeem324/telegram-referral-saas) · [`Scribd-Downloader-Telegram-Bot`](https://github.com/Mustkeem324/Scribd-Downloader-Telegram-Bot) · [`Onchain-Telegram-Trading-Bot`](https://github.com/Mustkeem324/Onchain-Telegram-Trading-Bot) |
 | **13** | **AI & Intelligent Apps** | **11** | Gemini / OpenAI Multi-Provider Routing, 128-d Face Biometrics, Liveness, OCR, NLP Matching | [`global-ai-job-hunter`](https://github.com/Mustkeem324/global-ai-job-hunter) · [`ai-interview-chatbot`](https://github.com/Mustkeem324/ai-interview-chatbot) · [`workforce-saas`](https://github.com/Mustkeem324/workforce-saas) |
 | **14** | **Data Analytics & EDA** | **7** | 70-Year Agro Yield Aggregation, Exploratory Data Analysis, Mantine Analytics Tables | [`Manufac-Analytics---Agriculture-Data-Analysis`](https://github.com/Mustkeem324/Manufac-Analytics---Agriculture-Data-Analysis) · [`Teachnook_Poject_EDA`](https://github.com/Mustkeem324/Teachnook_Poject_EDA) · [`upes-project`](https://github.com/Mustkeem324/upes-project) |
-
-</details>
 
 ---
 
@@ -119,45 +113,25 @@
 | **14** | [**session-share-extensionv3**](https://github.com/Mustkeem324/session-share-extensionv3) | Chrome Manifest V3 extension enabling passwordless encrypted cookie/session sharing via PBKDF2 (100k iter) & AES. | `Chrome MV3` `Service Worker (750 LOC)` `CryptoJS` `Offscreen API` · `21` files | **7.7** | `A` |
 | **15** | [**Manufac-Analytics---Agriculture-Data-Analysis**](https://github.com/Mustkeem324/Manufac-Analytics---Agriculture-Data-Analysis) *(★1)* | Strongly-typed React/Mantine analytics dashboard aggregating 70 years (`1950–2020`) of Indian crop dataset metrics. | `TypeScript` `React` `Mantine UI` · `23` files · Custom `dataProcessor.ts` aggregation engine | **7.4** | `B+` |
 
-<details>
-<summary><b>🔬 Source-Verified Architecture Specifications for Top 15 Projects (Click to Expand)</b></summary>
+### Source-Verified Architecture Specifications (Top 15 Deep-Dive)
 
-1. **`global-ai-job-hunter`** · *Python `79.2%`, TypeScript `20.3%` · 17 commits · `2026-11-01`*
-   - **Modules:** `backend/app/services/connectors/` (`greenhouse.py`, `lever.py`, `ashby.py`, `remotive.py`, `arbeitnow.py`, `himalayas.py`, `jobicy.py`, `naukri_*.py`), `core/state_machine.py`, `multi_agent_orchestrator.py`, `resume_parser.py`, `resume_tailoring.py`, `routes_telegram.py`, `routes_audit.py`.
-   - **Verification:** GitHub Actions CI executes SQLAlchemy schema compilation and `pytest` across 12 test modules; dual `Dockerfile.backend` + `Dockerfile.frontend`.
-2. **`workforce-saas`** · *TypeScript `98.8%` · 17 commits · `2026-08-02`*
-   - **Modules:** `server/auth.ts` (scrypt + mandatory 32-char `JWT_SECRET` production guard), `server/faceProvider.ts` & `faceRecognition.ts` (128-d cosine/Euclidean matching + DEK encryption), `server/liveness.ts`, `server/statutory.ts` (PF 12%, ESI 0.75%, PT slabs, TDS), `server/metrics.ts` (Prometheus).
-   - **Verification:** GitHub Actions CI runs `tsc --noEmit`, `vite build`, and `vitest run server/tests/backend.test.ts`; Docker Compose stack included.
-3. **`smart-attendance-system`** · *TypeScript `99.4%` · 15 commits · `2026-11-25`*
-   - **Scale:** `1,678`-line `prisma/schema.prisma`, `409` files under `src/app/api/`, `84` UI pages (`page.tsx`), `11` RBAC enum roles (`SUPER_ADMIN` → `FIELD_SALES_REP` → `DISTRIBUTOR`), Capacitor Android APK project (`com.apex.electronics.distribution`).
-   - **Verification:** `test/*.ts` E2E suites + Puppeteer browser scripts + `Dockerfile` + 8 engineering runbooks (`WEB_ANDROID_ARCHITECTURE.md`, `MOBILE_OFFLINE_SYNC.md`, `API_INTEGRATION.md`).
-4. **`telegram-referral-saas`** · *TypeScript `98.7%` · 33 commits · `2026-11-15`*
-   - **Modules:** `backend/src/modules/` (`antifraud`, `campaigns`, `gamification`, `giveaways`, `referrals`, `rewards`, `subscriptions`, `telegram`, `verification`), `worker.ts` (BullMQ + `ioredis`), `ConnectedBot.ts` (AES-256-GCM encrypted bot tokens), `FraudEvent.ts` (8 anomaly types).
-   - **Verification:** Jest + Supertest suite (`backend/tests/saas-flow.test.ts`) + backend `Dockerfile`.
-5. **`ai-interview-chatbot`** · *TypeScript `98.7%` · `2026-09-05`*
-   - **Modules:** `llmService.ts` (supports `gemini`, `openai`, `mock`, `auto`), `socketService.ts`, `prisma/schema.prisma` (`User`, `Question`, `InterviewSession`), `authMiddleware.ts` (`authenticate`, `requireAdmin`), Zod validation.
-6. **`Scribd-Downloader-Telegram-Bot`** · *JavaScript `75.6%`, HTML `24.4%` · 22 commits · `2026-11-13`*
-   - **Modules:** `lib/main.js` (`1,256` LOC, custom concurrency + interval `SimpleQueue`), `api/webhook.js` (health/DB `?debug=1` diagnostics), `api/set-webhook.js` (auto webhook registration UI), `vercel.json`.
-7. **`Job-Listing-Portal`** · *JavaScript `98.5%` · `2024-09-26`*
-   - **Modules:** MVC `backend/controllers/` (`user`, `company`, `job`, `application`), `isAuthenticated.js` (cookie JWT), `cloudinary.js` + `multer.js`, Vite + Radix UI + Redux Toolkit frontend (`93` clean files).
-8. **`Discord-Chegg-Bot`** · *Python `100%` · 15 commits · `2025-04-09`*
-   - **Modules:** `main.py` (`563` LOC async `discord.Client` with `Intents.all()`, channel allowlists, multi-platform URL parsing, `boto3`), `webserver.py` (threaded Flask keep-alive server).
-9. **`E-commerce-API-with-Django`** · *Python `100%` · `2024-09-24`*
-   - **Modules:** `api/models.py` (`Category`, `Product`, `Order`), `api/views.py` (DRF `ModelViewSet` with Redis `cache.get`/`cache.set` 3600s TTL), `serializers.py`, Django Channels config.
-10. **`Live-Chat-Application-Socket.IO`** · *JavaScript `94.8%` · `2024-12-22`*
-    - **Modules:** `client/src/App.js` (Socket.IO `getOnlineUsers` sync), `redux/socketSlice.js`, `redux-persist`, Express + Mongoose `server/`.
-11. **`Full-Stack-Application-with-Django-GraphQL-React-and-Apollo-Client`** · *Python `56.6%`, JS `23.8%` · `2024-06-26`*
-    - **Modules:** `django_project/schema.py` (`ProductType` Graphene `DjangoObjectType` + `resolve_products`), React + `@apollo/client` frontend.
-12. **`Social-Media-Backend-REST-API`** · *JavaScript `100%` · `2024-07-05`*
-    - **Modules:** `authController.js` (`tokens[]` multi-session JWT tracking + `logoutAllDevices`), `profile`, `post`, `comment`, `like`, `friend`, `otp` routes + `errorMiddleware.js` + `loggerMiddleware.js`.
-13. **`Node.js-Authentication-Project`** · *JavaScript `56.4%`, EJS `39.8%` · `2024-07-11`*
-    - **Modules:** `app.js` (Passport `GoogleStrategy`, `express-session`), `controllers/authController.js`, `nodemailerConfig.js`, EJS auth views.
-14. **`session-share-extensionv3`** · *JavaScript `57.1%`, HTML `42.9%` · `2026-02-07`*
-    - **Modules:** `background.js` (`750` LOC MV3 service worker supporting v2 legacy & v3 PBKDF2-encrypted tokens, `offscreen.js` clipboard), `cookies.js` (`140` LOC cookie sanitizer).
-15. **`Manufac-Analytics---Agriculture-Data-Analysis`** · *TypeScript `68.7%`, HTML `20.3%` · `2024-06-23`*
-    - **Modules:** `src/App.tsx`, `src/dataProcessor.ts`, `src/Manufac_India_Agro_Dataset.json` (`1950–2020` annual crop extrema & average yields).
-
-</details>
+| # | Repository | Verified Source Modules, Schemas & Verification |
+| :-: | :--- | :--- |
+| **01** | [**global-ai-job-hunter**](https://github.com/Mustkeem324/global-ai-job-hunter) | `Python 79.2%` · `17` commits (`2026-11-01`) · `services/connectors/` (`greenhouse`, `lever`, `ashby`, `remotive`, `arbeitnow`, `himalayas`, `jobicy`, `naukri_*`), `state_machine.py`, `multi_agent_orchestrator.py`, `resume_tailoring.py`, `routes_telegram.py`, `12` Pytest suites in CI + dual Dockerfiles |
+| **02** | [**workforce-saas**](https://github.com/Mustkeem324/workforce-saas) | `TypeScript 98.8%` · `17` commits (`2026-08-02`) · `server/auth.ts` (scrypt + production 32-char `JWT_SECRET` guard), `faceProvider.ts` / `faceRecognition.ts` (128-d embeddings + DEK encryption), `liveness.ts`, `statutory.ts` (PF/ESI/PT/TDS), `metrics.ts` (Prometheus), Vitest + CI + Docker Compose |
+| **03** | [**smart-attendance-system**](https://github.com/Mustkeem324/smart-attendance-system) | `TypeScript 99.4%` · `15` commits (`2026-11-25`) · `1,678`-line `prisma/schema.prisma`, `409` files in `src/app/api/`, `84` UI pages, `11` RBAC enum roles, Capacitor Android APK (`com.apex.electronics.distribution`), TS + Puppeteer E2E suites + Dockerfile |
+| **04** | [**telegram-referral-saas**](https://github.com/Mustkeem324/telegram-referral-saas) | `TypeScript 98.7%` · `33` commits (`2026-11-15`) · `modules/` (`antifraud`, `campaigns`, `gamification`, `giveaways`, `referrals`, `rewards`, `subscriptions`, `telegram`, `verification`), `worker.ts` (BullMQ + `ioredis`), `ConnectedBot.ts` (AES-256-GCM bot tokens), `FraudEvent.ts`, Jest (`saas-flow.test.ts`) + Docker |
+| **05** | [**ai-interview-chatbot**](https://github.com/Mustkeem324/ai-interview-chatbot) | `TypeScript 98.7%` · (`2026-09-05`) · `llmService.ts` (`gemini` / `openai` / `mock` / `auto` router), `socketService.ts`, `prisma/schema.prisma` (`User`, `Question`, `InterviewSession`), `authMiddleware.ts` (`authenticate`, `requireAdmin`), Zod validation |
+| **06** | [**Scribd-Downloader-Telegram-Bot**](https://github.com/Mustkeem324/Scribd-Downloader-Telegram-Bot) | `JavaScript 75.6%` · `22` commits (`2026-11-13`) · `lib/main.js` (`1,256` LOC with custom concurrency + interval `SimpleQueue`), `api/webhook.js` (`?debug=1` Mongo health probe), `api/set-webhook.js`, `vercel.json` live deployment |
+| **07** | [**Job-Listing-Portal**](https://github.com/Mustkeem324/Job-Listing-Portal) | `JavaScript 98.5%` · (`2024-09-26`) · MVC `backend/controllers/` (`user`, `company`, `job`, `application`), `isAuthenticated.js` (cookie JWT), `cloudinary.js` + `multer.js`, Vite + Radix UI + Redux Toolkit (`93` clean files) |
+| **08** | [**Discord-Chegg-Bot**](https://github.com/Mustkeem324/Discord-Chegg-Bot) | `Python 100%` · `15` commits (`2025-04-09`) · `main.py` (`563` LOC async `discord.Client` with `Intents.all()`, channel allowlists, multi-platform URL parser, `boto3` S3), `webserver.py` (threaded Flask keep-alive) |
+| **09** | [**E-commerce-API-with-Django**](https://github.com/Mustkeem324/E-commerce-API-with-Django) | `Python 100%` · (`2024-09-24`) · `api/models.py` (`Category`, `Product`, `Order`), `api/views.py` (DRF `ModelViewSet` with Redis `cache.get`/`cache.set` 3600s TTL), `serializers.py`, Django Channels alerts |
+| **10** | [**Live-Chat-Application-Socket.IO**](https://github.com/Mustkeem324/Live-Chat-Application-Socket.IO) | `JavaScript 94.8%` · (`2024-12-22`) · `client/src/App.js` (Socket.IO `getOnlineUsers` sync), `redux/socketSlice.js`, `redux-persist`, Express + Mongoose `server/` |
+| **11** | [**Full-Stack-Application-with-Django-GraphQL-React-and-Apollo-Client**](https://github.com/Mustkeem324/Full-Stack-Application-with-Django-GraphQL-React-and-Apollo-Client) | `Python 56.6%, JS 23.8%` · (`2024-06-26`) · `django_project/schema.py` (`ProductType` Graphene `DjangoObjectType` + `resolve_products`), React + `@apollo/client` frontend |
+| **12** | [**Social-Media-Backend-REST-API**](https://github.com/Mustkeem324/Social-Media-Backend-REST-API) | `JavaScript 100%` · (`2024-07-05`) · `authController.js` (`tokens[]` multi-session JWT tracking + `logoutAllDevices`), `profile`, `post`, `comment`, `like`, `friend`, `otp` routes + `errorMiddleware.js` + `loggerMiddleware.js` |
+| **13** | [**Node.js-Authentication-Project**](https://github.com/Mustkeem324/Node.js-Authentication-Project) | `JavaScript 56.4%, EJS 39.8%` · (`2024-07-11`) · `app.js` (Passport `GoogleStrategy`, `express-session`), `controllers/authController.js`, `nodemailerConfig.js`, EJS auth views |
+| **14** | [**session-share-extensionv3**](https://github.com/Mustkeem324/session-share-extensionv3) | `JavaScript 57.1%, HTML 42.9%` · (`2026-02-07`) · `background.js` (`750` LOC MV3 service worker supporting v2 legacy & v3 PBKDF2-encrypted tokens, `offscreen.js` clipboard), `cookies.js` (`140` LOC cookie sanitizer) |
+| **15** | [**Manufac-Analytics---Agriculture-Data-Analysis**](https://github.com/Mustkeem324/Manufac-Analytics---Agriculture-Data-Analysis) | `TypeScript 68.7%, HTML 20.3%` · (`2024-06-23`) · `src/App.tsx`, `src/dataProcessor.ts`, `src/Manufac_India_Agro_Dataset.json` (`1950–2020` annual crop extrema & average yields) |
 
 ---
 
@@ -189,8 +163,7 @@
 | **14** | [**session-share-extensionv3**](https://github.com/Mustkeem324/session-share-extensionv3) | 8 | 7 | 8 | 8 | 8 | 8 | 8 | 7 | 7 | **69/90** | **7.7** | `A` |
 | **15** | [**Manufac-Analytics---Agriculture-Data-Analysis**](https://github.com/Mustkeem324/Manufac-Analytics---Agriculture-Data-Analysis) | 7 | 8 | 7 | 7 | 7 | 7 | 8 | 8 | 8 | **67/90** | **7.4** | `B+` |
 
-<details>
-<summary><b>🏆 Community-Adopted & Notable Open-Source Scores (+10 Audited Repositories)</b></summary>
+### Community-Adopted & Notable Open-Source Scores (+10 Audited Repositories)
 
 | Repository | Signal | Stack | Impl | Qual | Util | Arch | Docs | Innov | App | Maint | Demo | Total | Avg |
 | :--- | :---: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
@@ -204,8 +177,6 @@
 | [**Python-Chegg-Answer-Scraper**](https://github.com/Mustkeem324/Python-Chegg-Answer-Scraper) | `★4 · ⑂5` | Python · Poetry · BS4 | 7 | 6 | 8 | 7 | 7 | 7 | 7 | 7 | 8 | **64/90** | **7.1** |
 | [**Academia.edu-Downloader**](https://github.com/Mustkeem324/Academia.edu-Downloader) | `★11 · ⑂2` | Python · Requests | 7 | 5 | 9 | 6 | 7 | 7 | 8 | 6 | 8 | **63/90** | **7.0** |
 | [**Phone-Number-Details-Extractor**](https://github.com/Mustkeem324/Phone-Number-Details-Extractor) | `★5 · ⑂1` | Python · Folium · Geo | 7 | 6 | 8 | 6 | 8 | 7 | 7 | 6 | 8 | **63/90** | **7.0** |
-
-</details>
 
 ### Portfolio-Wide Engineering Scorecard
 
@@ -260,13 +231,15 @@
 
 <div align="center">
 
-**`Automate what repeats. Engineer what matters. Ship what lasts.`**
+<p><code>Automate what repeats. Engineer what matters. Ship what lasts.</code></p>
 
-[![Email](https://img.shields.io/badge/mustkeem%40freelancekar.com-06B6D4?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mustkeem@freelancekar.com)
-[![Gmail](https://img.shields.io/badge/mustkeem324%40gmail.com-6366F1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mustkeem324@gmail.com)
-[![Website](https://img.shields.io/badge/freelancekar.com-10B981?style=for-the-badge&logo=vercel&logoColor=white)](https://freelancekar.com/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=react&logoColor=38BDF8)](https://portfolio-five-mu-18.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mustkeemahmad324)
+<a href="mailto:mustkeem@freelancekar.com"><img src="https://img.shields.io/badge/mustkeem%40freelancekar.com-06B6D4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Freelancekar" /></a>
+<a href="mailto:mustkeem324@gmail.com"><img src="https://img.shields.io/badge/mustkeem324%40gmail.com-6366F1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Gmail" /></a>
+<a href="https://freelancekar.com/"><img src="https://img.shields.io/badge/freelancekar.com-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
+<a href="https://portfolio-five-mu-18.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=react&logoColor=38BDF8" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/mustkeemahmad324"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
+<br/><br/>
 
 <sub>© 2026 Mustkeem Ahmad · Freelancekar · Original README archived at <a href="./README.backup.md"><code>README.backup.md</code></a> · Audited Dec 2026</sub>
 
